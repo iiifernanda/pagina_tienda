@@ -1,0 +1,131 @@
+@font-face {
+    font-family: 'CoolveticaCustom';
+    src: url(Coolvetica\ Rg.otf);
+}
+/*FUENTE PERSONALIZADA DESCARGADA DESDE DAFONTS*/ 
+
+*{
+    margin: 0;
+    padding: 0;
+    text-decoration: none;
+    list-style: none;
+}
+
+body {
+    background: linear-gradient(
+        150deg, 
+        rgba(227, 56, 142)0%,
+        rgba(255, 144, 185) 10%, 
+        rgba(255, 182, 193, 1) 30%,
+        rgba(255, 197, 211, 1) 51%, 
+        rgb(255, 216, 225) 65%, 
+        rgba(white) 100%
+    );
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+header {
+    min-height: 100vh;
+}
+img {
+    max-width: 100%;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.menu {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 0;
+}
+
+.logo {
+    color: #ff0099;
+    font-size: 25px;
+    text-transform: uppercase;
+}
+
+.navbar ul {
+    display: flex;
+    align-items: center;
+}
+
+.navbar ul li {
+    padding: 0 20px;
+    font-size: 20px;
+}
+
+.navbar ul li a {
+    color: rgb(195, 180, 193);
+}
+
+.navbar ul li a:hover {
+    color: #ff0099;
+}
+
+#menu {
+    display: none;
+}
+
+.menu-icono {
+    width: 25%px;
+}
+
+.menu label {
+    cursor: pointer;
+    display: none;
+}
+
+.header-content {
+    display: flex;
+    margin-top: 150px;
+}
+
+.header-txt {
+    flex-basis: 50%;
+    padding-right: 120px;
+}
+
+.header-txt h1 {
+    font-family: 'CoolveticaCustom', sans-serif;
+    font-size: 100px;
+    line-height: 1;
+    color: rgb(38, 38, 38);
+    margin-bottom: 15px;
+}
+
+.header-txt span {
+    font-family: 'CoolveticaCustom', sans-serif;
+    font-size: 100px;
+    line-height: 1;
+    color: #ff0099;
+    margin-bottom: 15px;
+}
+
+.header-txt p {
+    font-size: 20px;
+    color: rgb(55, 55, 55);
+    margin-bottom: 50px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 13px 30px;
+    background: linear-gradient(
+        90deg, 
+        rgba(244,77,243,1) 0%, 
+        rgba(255,0,182,1) 100%
+    );
+    color: white;
+    font-size: 18px;
+    border-radius: 15%;
+    box-shadow: #d686b6;
+}
+
+.header-img {
+    flex-basis: 100%;
+    height: 100%;
+    width: auto;
+}
